@@ -3,6 +3,7 @@ import HeadingSection from "@/components/HeadingSection";
 import Gridcards from "@/components/GridCards";
 import { Whychooseus } from "@/components/Whychooseus";
 import { InfiniteMovingCardsDemo } from "@/components/InfinteCards";
+import Cardhover from "@/components/CardHover";
 export default function Home() {
   return (
     <>
@@ -11,6 +12,7 @@ export default function Home() {
         <Gridcards />
         <Whychooseus />
         <InfiniteMovingCardsDemo />
+        <Cardhover />
       </div>
     </>
   );
