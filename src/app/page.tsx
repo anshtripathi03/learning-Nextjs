@@ -4,6 +4,7 @@ import Gridcards from "@/components/GridCards";
 import { Whychooseus } from "@/components/Whychooseus";
 import { InfiniteMovingCardsDemo } from "@/components/InfinteCards";
 import Cardhover from "@/components/CardHover";
+import Wavybackground from "@/components/Wavybackground";
 export default function Home() {
   return (
     <>
@@ -13,6 +14,7 @@ export default function Home() {
         <Whychooseus />
         <InfiniteMovingCardsDemo />
         <Cardhover />
+        <Wavybackground />
       </div>
     </>
   );
